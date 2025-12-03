@@ -36,7 +36,7 @@ console.log('Exercise 10 result:', hasSoup);
 
 
 //Excercise 11
-const nums = [100, 5, 23, 15, 21, 72, 9, 45, 66, 7, 81, 90];
+const nums= [100, 5, 23, 15, 21, 72, 9, 45, 66, 7, 81, 90];
 let odds= [] 
 for (const num of nums){
     if (num % 2 !== 0){
@@ -45,3 +45,60 @@ for (const num of nums){
 }
 
 console.log('Exercise 11 result:', odds);
+
+//Excercise 12
+
+ let fizz= [];
+ let buzz= [];
+ let fizzbuzz= [];
+
+ for (let num of nums){
+    if (num % 3 === 0){
+        fizz.push(num);
+
+ }
+
+ if  (num % 5 === 0){
+    buzz.push(num);
+ }
+
+ if (num % 3 === 0 && num % 5 === 0){
+    fizzbuzz.push(num)
+ }
+ }
+
+
+console.log('Exercise 12 Results:');
+console.log('  fizz:', fizz);
+console.log('  buzz:', buzz);
+console.log('  fizzbuzz:', fizzbuzz);
+
+// Excercise 13
+
+const numArrays= [
+    [100, 5, 23],
+    [15, 21, 72, 9],
+    [45, 66],
+    [7, 81, 90]
+];
+
+let numList= numArrays[numArrays.length - 1];
+
+console.log('Exercise 13 result:', numList);
+
+//Excercise 14
+
+let num= numArrays[2][1]
+console.log('Exercise 14 result:', num);
+
+// Excercise 15
+
+let total = 0
+for (let arr of numArrays) {
+for (let num of arr){
+
+total += num;
+}
+
+}
+console.log('Exercise 15 result:\n', total);
